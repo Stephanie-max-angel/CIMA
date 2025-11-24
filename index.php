@@ -14,7 +14,7 @@
             <div class="header-main-logo"><img src="images/cima-1.png" alt=""></div>
             <div class="header-main-menu">
                     <ul>
-                        <li class="donate"><a href="don.html">DONATE</a></li>
+                        <li class="donate"><a href="don.php">DONATE</a></li>
                         <li><a href="Enroll.html">ENROLL</a></li>
                         <li class="menu"><span><a href="#"><img src="images/bars-solid-full.svg"  height="25px" width="30px"></span><span>MENU</span></a>
                           <ul class="dropdown-menu">
