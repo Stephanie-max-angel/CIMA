@@ -185,10 +185,10 @@
             <div class="header-main-logo"><img src="images/cima-1.png" alt=""></div>
             <div class="header-main-menu">
                     <ul>
-                        <li class="donate"><a href="don.html">DONATE</a></li>
+                        <li class="donate"><a href="don.php">DONATE</a></li>
                         <div class="line"></div>
-                        <li><a href="Enroll.html">ENROLL</a></li>
-                        <li class="menu"><span><a href="#"><img src="bars-solid-full.svg"  height="25px" width="30px"></span><span>MENU</span></a></li>
+                        <li><a href="Enroll.php">ENROLL</a></li>
+                        <li class="menu"><span><a href="#"><img src="images/bars-solid-full.svg"  height="25px" width="30px"></span><span>MENU</span></a></li>
                     </ul>
             </div>
     
@@ -224,7 +224,7 @@
             <h1 class="h1">Motto</h1> 
 
             <h1>"Empowering Minds, Shaping Futures."</h1>
-            <p>The motto "Empowering Minds, Shaping Futures" reflects a holistic approach to education, where empowering minds signifies giving students the tools to think critically, explore their potential, and develop confidence in their abilities. This aspect focuses on nurturing intellectual curiosity, independence, and problem-solving skills, ensuring students are not just passive recipients of information but active learners. Meanwhile, shaping futures emphasizes the long-term influence of education, preparing students not only academically but also personally, socially, and ethically, to thrive in a rapidly changing world. Together, the motto embodies a vision of education as both a transformative and empowering journey that shapes both the individual and the world they will impact. <br><br><br><br><br></p>
+            <p>The motto "Empowering Minds, Shaping Futures" reflects a holistic approach to education, where empowering minds signifies giving students the tools to think critically, explore their potential, and develop confidence in their abilities. This aspect focuses on nurturing intellectual curiosity, independence, and problem-solving skills, ensuring students are not just passive recipients of information but active learners. Meanwhile, shaping futures emphasizes the long-term influence of education, preparing students not only academically but also personally, socially, and ethically, to thrive in a rapidly changing world. Together, the motto embodies a vision of education as both a transformative and empowering journey that shapes both the individual and the world. <br><br><br><br><br></p>
         </div>
     </section> 
 

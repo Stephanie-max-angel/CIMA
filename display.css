@@ -1,0 +1,96 @@
+/* MOBILE VERSION */
+@media (max-width: 768px) {
+
+    /* Header fixes */
+    .header-main-nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header-main-menu > ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .header-main-logo img {
+        width: 150px;
+    }
+
+    /* Fix section 1 */
+    .section {
+        padding: 20px;
+        height: auto;
+        text-align: center;
+    }
+
+    .section img {
+        width: 100%;
+        height: auto;
+        float: none;
+        margin: 20px 0;
+    }
+
+    .section h1,
+    .section p {
+        margin-left: 0;
+    }
+
+    /* Fix section 2 */
+    .section2 {
+        height: auto;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .section2 img {
+        width: 100%;
+        height: auto;
+        float: none;
+        margin: 20px 0;
+    }
+
+    .section2statements {
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    /* Statistics boxes */
+    .boxjs {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 0;
+        gap: 20px;
+    }
+
+    label {
+        font-size: 50px;
+        margin-top: 0;
+    }
+
+    /* Partner logos */
+    .container1 {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0;
+        gap: 20px;
+    }
+
+    .container1 img {
+        width: 80%;
+        height: auto;
+    }
+
+    /* Footer */
+    .bg {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 40px 0;
+    }
+
+    .footer {
+        margin-left: 0;
+        display: block;
+        margin: 20px auto;
+    }
+}

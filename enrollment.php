@@ -173,7 +173,7 @@
                         <li class="donate"><a href="don.html">DONATE</a></li>
                         <div class="vertical_line"></div>
                         <li><a href="Enroll.html">ENROLL</a></li>
-                        <li class="menu"><span><a href="#"><img src="bars-solid-full.svg"  height="25px" width="30px"></span><span>MENU</span></a></li>
+                        <li class="menu"><span><a href="#"><img src="images/bars-solid-full.svg"  height="25px" width="30px"></span><span>MENU</span></a></li>
                     </ul>
             </div>
     

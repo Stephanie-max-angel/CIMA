@@ -9,7 +9,6 @@
 
     <style>
          body{
-        
         font-size: large;
          margin: 0;
          padding: 0;
@@ -63,17 +62,63 @@
          text-decoration: underline;
          text-underline-offset: 8px;
       }
-      .line{
+        .ver_line{
          border-right: 1px solid;
          height: 100%;
         margin: 0;
         
       }
-      .menu{
-        display: flex;
+
+          .menu {
+        position: relative; /* needed for dropdown to position correctly */
+        display: inline-block; /* fixes double dropdown bug */
+        margin: 0;
+        padding: 0;
+    }
+
+/* Style the icon + text */
+    .menu > a {
         align-items: center;
-        margin: 0
-      }
+        gap: 6px;
+        padding: 10px;
+        }
+
+    /* Dropdown styles */
+    .dropdown-menu {
+    position: absolute;
+    top: 100%; /* below header */
+    right: 0;
+    background-color: #181a1d;
+    width: 200px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 4px;
+    z-index: 999;
+    display: none;
+
+    }
+
+    .dropdown-menu li a {
+    display: block;
+    color: #fff;
+    padding: 12px 16px;
+    text-decoration: none;
+    font-size: 18px;
+    text-align: left;
+    }
+
+    .dropdown-menu li a:hover {
+    background-color: #ca8074;
+    }
+
+    .menu:hover > .dropdown-menu {
+    display: block;
+    }
+    .dropdown-menu.show {
+        display: flex;
+    }
+
         .image-container img{
             width: 100%;
             height: 800px;
@@ -185,10 +230,10 @@
             <div class="header-main-logo"><img src="images/cima-1.png" alt=""></div>
             <div class="header-main-menu">
                     <ul>
-                        <li class="donate"><a href="don.html">DONATE</a></li>
-                        <div class="line"></div>
-                        <li><a href="Enroll.html">ENROLL</a></li>
-                        <li class="menu"><span><a href="#"><img src="bars-solid-full.svg"  height="25px" width="30px"></span><span>MENU</span></a></li>
+                        <li class="donate"><a href="don.php">DONATE</a></li>
+                        <div class="ver_line"></div>
+                        <li><a href="Enroll.php">ENROLL</a></li>
+                        <li class="menu"><a href="#"><img src="images/bars-solid-full.svg"  height="25px" width="30px">MENU</a></li>
                     </ul>
             </div>
     
@@ -197,6 +242,13 @@
 
     <!--JavaScript code for header movement-->
     <script>
+
+          
+       document.querySelector('.menu > a').addEventListener('click', e => {
+        e.preventDefault();
+        e.currentTarget.parentElement.querySelector('.dropdown-menu').classList.toggle('show');
+      });
+
         let lastScroll = 0;
         const header = document.getElementById("header");
         window.addEventListener("scroll", () => {
@@ -236,7 +288,7 @@
 
         You can come to our school office to receive and complete the enrollment form. <br><br>
         You can download an Enrollment Form from the right column of our website and complete and send it with the documents.
-        You can complete an <a href="enrollment.html">Online Enrollment Form </a>from our website, then we will contact you for signatures and documents. <br><br>
+        You can complete an <a href="enrollment.php">Online Enrollment Form </a>from our website, then we will contact you for signatures and documents. <br><br>
         Please bring the following documents to finalize your enrollment:
         Proof of birth: Birth Certificate, Baptismal Certificate, Passport (Please see AB 699 Compliance)
         Parent's photo ID: Guardianship documents if you are not the parent. <br><br>

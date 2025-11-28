@@ -39,6 +39,7 @@ function validation() {
     { id: "Student_Email", type: "email", errorId: "Email1", name: "Email" },
     { id: "Student_Phone_Number", type: "phone", errorId: "Phonenumber1", name: "Phone number" },
     { id: "Father_Fullname", type: "text", errorId: "Fullname2", name: "Father full name" },
+
     { id: "Father_Phonenumber", type: "phone", errorId: "Phonenumber2", name: "Father phone number" },
     { id: "Father_Email", type: "email", errorId: "Email2", name: "Father email" },
     { id: "Mother_Fullname", type: "text", errorId: "Fullname3", name: "Mother full name" },
@@ -83,3 +84,8 @@ function validation() {
 
   return true; // Passes validation
 }
+
+
+
+
+

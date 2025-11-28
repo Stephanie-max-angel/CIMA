@@ -22,7 +22,6 @@
          position: fixed;
          
          
-        
       }
       .header-main-nav{
             display: flex;
@@ -95,7 +94,7 @@
             gap: 10px;
             justify-content: space-between;
             line-height: 80px;
-            margin-left: 170px;
+            padding-right: 60px;
             margin-top: 20px;
         }
         .box1{
@@ -288,10 +287,10 @@
             <div class="header-main-logo"><img src="images/cima-1.png" alt=""></div>
             <div class="header-main-menu">
                     <ul>
-                        <li class="donate"><a href="don.html">DONATE</a></li>
+                        <li class="donate"><a href="don.php">DONATE</a></li>
                         <div class="ver_line"></div>
-                        <li><a href="Enroll.html">ENROLL</a></li>
-                        <li class="menu"><span><a href="#"><img src="bars-solid-full.svg"  height="25px" width="30px"></span><span>MENU</span></a></li>
+                        <li><a href="Enroll.php">ENROLL</a></li>
+                        <li class="menu"><span><a href="#"><img src="images/bars-solid-full.svg"  height="25px" width="30px"></span><span>MENU</span></a></li>
                     </ul>
             </div>
     
@@ -320,13 +319,16 @@
     </div>
 
     <div class="pay">
-        <div class="box1">₦1,000</div>
-        <div class="box2">₦3,000</div>
-        <div class="box3">₦5,000</div> 
-        <div class="box4">₦10,000</div>
-        <div class="box5">₦20,000</div>
-        <div class="box6">Others</div>
+        <button class="box1" onclick="pay(1000)">₦1,000</button>
+        <button class="box2" onclick="pay(3000)">₦3,000</button>
+        <button class="box3" onclick="pay(5000)">₦5,000</button> 
+        <button class="box4" onclick="pay(10000)">₦10,000</button>
+        <button class="box5" onclick="pay(20000)">₦20,000</button>
+        <button class="box6" onclick="enterCustom()">Others</button>
      </div>  
+     <script src="https://js.paystack.co/v1/inline.js">
+     </script>
+     
 
      <div class="radiobox">
         <input type="radio" name="monthly donation" id="radio"><span>Make this a monthly donation</span> <br> <br>
@@ -469,7 +471,36 @@ Secondary School"></textarea>
 
          </form> <br><br><br><br><br><br>
 
-         <button>DONATE</button><br><br><br>
+         <button onclick="payWithPayStack()">DONATE</button><br><br><br>
+
+    <script>
+        function pay(amount){
+            var handler = PaystackPop.setup({
+                key: 'pk_test_f62381d3637ddccaac1f39f69b2fc7f1caa590e0',
+                email: 'stephanieedeigba33@gmail.com',
+                amount: amount * 100,
+                currency: 'NGN',
+                ref: 'REF-' + Math.floor(Math.random() * 10000000000),
+
+                callback: function(response){
+                    alert('Payment Successful! Reference: ' + response.reference);
+                },
+                onClose: function(){
+                    alert('Payment window closed.');
+                }
+            });
+
+            handler.openIframe();
+        }
+
+        function enterCustom() {
+            let custom = prompt("Enter amount:");
+            if(custom && !isNaN(custom)){
+                pay(Number(custom));
+            }
+        }
+        </script>
+
 
          <!--footer-->
 
